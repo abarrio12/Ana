@@ -1,2 +1,6 @@
 *.pkl
 MicroBrain*/
+
+# Ignore large generated files
+*.pkl
+MicroBrain*/
